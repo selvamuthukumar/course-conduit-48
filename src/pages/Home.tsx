@@ -56,7 +56,7 @@ type ImpactStat = {
 
 const impactStats: ImpactStat[] = [
   { icon: GraduationCap, value: 500, suffix: "+ Trainees", label: "Built training-to-employment pipeline reaching 500+ students in electronics manufacturing sector" },
-  { icon: Award, text: "Govt. of India", label: "Appreciated by the Ministry of Skill Development, Government of India and Chambers of Commerce" },
+  { icon: Award, text: "Govt. of India", label: "Appreciated by the Ministry of Electronics and Information Technology, Government of India and Chambers of Commerce" },
   { icon: UserPlus, prefix: "Mobilised ", value: 15000, suffix: "+ Students", label: "Mobilised 15,000+ students across NCR and Tamil Nadu for government-backed electronics skills training" },
   { icon: Briefcase, value: 70, suffix: "% Trainees", label: "Secured jobs after completing our government-backed training programs" },
 ];
